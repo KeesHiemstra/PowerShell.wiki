@@ -10,6 +10,6 @@ Short description
 
 ##### Result
 
-image...
+![Help Example 1](https://github.com/KeesHiemstra/PowerShell/blob/master/Images/HelpExample_01.png)
 
 
