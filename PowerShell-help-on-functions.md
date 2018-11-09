@@ -12,7 +12,7 @@ Short description
 
 ##### Result
 
-![Help Example 1](https://github.com/KeesHiemstra/PowerShell/blob/master/Images/HelpExample_01.png)
+![Help example 1](https://github.com/KeesHiemstra/PowerShell/blob/master/Images/HelpExample_01.png)
 
 ## .REMARKS
 
@@ -23,6 +23,8 @@ The interpretation of help is different when the .Remarks header found in the he
 ### First line
 
 The first line of the example is prefixed with `PS C:\>`. When the first line a greater than `>` character contains, the prefix limited to `PC>` and everything before this is removed.
+
+The leading spaces are removed when the .EXAMPLE includes a sample of the result of the function.
 
 ```
 .EXAMPLE
@@ -37,3 +39,6 @@ The first line of the example is prefixed with `PS C:\>`. When the first line a 
     Result  Value
 ```
 
+##### Result
+
+![Help example 2](https://github.com/KeesHiemstra/PowerShell/blob/master/Images/HelpExample_02.png)
